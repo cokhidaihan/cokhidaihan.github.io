@@ -1,6 +1,12 @@
 // Chuyển ngữ Việt / Anh. Khóa là đúng chữ tiếng Việt trên trang; sửa chữ tiếng Việt thì sửa cả khóa ở đây.
 (()=>{
 const EN={
+ "Thủy điện A Roàng (Huế)": "A Roang Hydropower Plant (Hue)",
+ "Sửa chữa, bảo dưỡng van cầu nhà máy thủy điện": "Repair and maintenance of the hydropower plant spherical valve",
+ "Tháng 7/2026": "July 2026",
+ "2026 · Sửa chữa, bảo dưỡng van cầu": "2026 \u00b7 Spherical valve repair and maintenance",
+ "Chế tạo bồn, thiết bị nhà máy đường KCP Sơn Hòa": "Fabrication of tanks and equipment for KCP Son Hoa sugar factory",
+ "Chế tạo cửa van tại nhà máy": "Gate fabrication at the factory",
  "Lắp đặt thiết bị cơ điện tổ máy": "Installation of generating unit E&M equipment",
  "Tổ hợp kết cấu tại bãi cổng trục": "Assembly in the gantry crane yard",
  "Tổ hợp, hàn kết cấu tại bãi nhà máy": "Assembly and welding in the factory yard",

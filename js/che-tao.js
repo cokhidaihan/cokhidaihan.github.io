@@ -1,16 +1,31 @@
 // Album ảnh chế tạo tại xưởng, theo công trình. Cùng cấu trúc với cong-trinh.js.
 const CHE_TAO=[
  {
-  "id": "ct-cua-van",
-  "ten": "Kết cấu cửa van tại nhà máy",
-  "nhom": "xuong",
+  "id": "ct-can-gio",
+  "ten": "Cửa van inox SUS304 – Dự án Cần Giờ (TP. Hồ Chí Minh)",
+  "nhom": "ht",
   "hd": [
    {
-    "muc": "Chế tạo kết cấu cửa van tại nhà máy",
+    "muc": "Chế tạo cửa van tại nhà máy",
     "doitac": "",
     "kl": "",
     "tg": "",
     "anh": [
+     "anh/che-tao/can-gio/can-gio-ct-01.webp",
+     "anh/che-tao/can-gio/can-gio-ct-02.webp",
+     "anh/che-tao/can-gio/can-gio-ct-03.webp",
+     "anh/che-tao/can-gio/can-gio-ct-04.webp",
+     "anh/che-tao/can-gio/can-gio-ct-05.webp",
+     "anh/che-tao/can-gio/can-gio-ct-06.webp",
+     "anh/che-tao/can-gio/can-gio-ct-07.webp",
+     "anh/che-tao/can-gio/can-gio-ct-08.webp",
+     "anh/che-tao/can-gio/can-gio-ct-09.webp",
+     "anh/che-tao/can-gio/can-gio-ct-10.webp",
+     "anh/che-tao/can-gio/can-gio-ct-11.webp",
+     "anh/che-tao/can-gio/can-gio-ct-12.webp",
+     "anh/che-tao/can-gio/can-gio-ct-13.webp",
+     "anh/che-tao/can-gio/can-gio-ct-14.webp",
+     "anh/che-tao/can-gio/can-gio-ct-15.webp",
      "anh/cong-trinh/ct-fb_52.webp",
      "anh/cong-trinh/nha-may-01.webp",
      "anh/cong-trinh/nha-may-02.webp",
@@ -25,11 +40,38 @@ const CHE_TAO=[
      "anh/cong-trinh/ct-gp_111.webp",
      "anh/cong-trinh/ct-gp_112.webp",
      "anh/cong-trinh/ct-gp_124.webp",
-     "anh/cong-trinh/ct-gp_128.webp",
      "anh/cong-trinh/ct-gp_116.webp",
-     "anh/cong-trinh/ct-gp_120.webp",
      "anh/cong-trinh/ct-gp_251.webp",
      "anh/cong-trinh/ct-gp_345.webp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ct-duong-kcp",
+  "ten": "Nhà máy đường KCP (Phú Yên)",
+  "nhom": "cn",
+  "hd": [
+   {
+    "muc": "Chế tạo bồn, thiết bị nhà máy đường KCP Sơn Hòa",
+    "doitac": "KCP Phú Yên",
+    "kl": "",
+    "tg": "",
+    "anh": [
+     "anh/che-tao/kcp-son-hoa/kcp-01.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-02.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-03.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-04.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-05.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-06.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-07.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-08.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-09.webp",
+     "anh/che-tao/kcp-son-hoa/kcp-10.webp",
+     "anh/cong-trinh/gp-kcp_02.webp",
+     "anh/cong-trinh/gp-kcp_01.webp",
+     "anh/cong-trinh/gp-kcp_03.webp",
+     "anh/cong-trinh/gp-kcp_04.webp"
     ]
    }
   ]
@@ -72,7 +114,6 @@ const CHE_TAO=[
     "anh": [
      "anh/cong-trinh/ct-gp_095.webp",
      "anh/cong-trinh/ct-gp_039.webp",
-     "anh/cong-trinh/ct-gp_009.webp",
      "anh/cong-trinh/ct-gp_105.webp",
      "anh/cong-trinh/ct-gp_107.webp",
      "anh/cong-trinh/ct-fb_26.webp",
@@ -95,7 +136,6 @@ const CHE_TAO=[
      "anh/cong-trinh/ct-fb_62.webp",
      "anh/cong-trinh/ct-fb_64.webp",
      "anh/cong-trinh/ct-fb_63.webp",
-     "anh/cong-trinh/ct-gp_254.webp",
      "anh/cong-trinh/ct-gp_334.webp",
      "anh/cong-trinh/ct-gp_114.webp",
      "anh/cong-trinh/ct-zl_47.webp",
@@ -120,25 +160,6 @@ const CHE_TAO=[
      "anh/cong-trinh/ct-gp_317.webp",
      "anh/cong-trinh/ct-zl_37.webp",
      "anh/cong-trinh/ct-zl_39.webp"
-    ]
-   }
-  ]
- },
- {
-  "id": "ct-duong-kcp",
-  "ten": "Nhà máy đường KCP (Phú Yên)",
-  "nhom": "cn",
-  "hd": [
-   {
-    "muc": "Gia công chế tạo tại xưởng",
-    "doitac": "KCP Phú Yên",
-    "kl": "",
-    "tg": "",
-    "anh": [
-     "anh/cong-trinh/gp-kcp_02.webp",
-     "anh/cong-trinh/gp-kcp_01.webp",
-     "anh/cong-trinh/gp-kcp_03.webp",
-     "anh/cong-trinh/gp-kcp_04.webp"
     ]
    }
   ]

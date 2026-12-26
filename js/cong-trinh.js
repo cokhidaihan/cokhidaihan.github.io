@@ -58,6 +58,35 @@ const CONG_TRINH=[
   ]
  },
  {
+  "id": "a-roang",
+  "ten": "Thủy điện A Roàng (Huế)",
+  "nhom": "td",
+  "hd": [
+   {
+    "muc": "Sửa chữa, bảo dưỡng van cầu nhà máy thủy điện",
+    "doitac": "",
+    "kl": "",
+    "tg": "Tháng 7/2026",
+    "anh": [
+     "anh/du-an/a-roang/a-roang-01.webp",
+     "anh/du-an/a-roang/a-roang-02.webp",
+     "anh/du-an/a-roang/a-roang-03.webp",
+     "anh/du-an/a-roang/a-roang-04.webp",
+     "anh/du-an/a-roang/a-roang-05.webp",
+     "anh/du-an/a-roang/a-roang-06.webp",
+     "anh/du-an/a-roang/a-roang-07.webp",
+     "anh/du-an/a-roang/a-roang-08.webp",
+     "anh/du-an/a-roang/a-roang-09.webp",
+     "anh/du-an/a-roang/a-roang-10.webp",
+     "anh/du-an/a-roang/a-roang-11.webp",
+     "anh/du-an/a-roang/a-roang-12.webp",
+     "anh/du-an/a-roang/a-roang-13.webp",
+     "anh/du-an/a-roang/a-roang-14.webp"
+    ]
+   }
+  ]
+ },
+ {
   "id": "son-tay",
   "ten": "Thủy điện Sơn Tây",
   "nhom": "td",
