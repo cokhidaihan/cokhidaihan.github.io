@@ -23,11 +23,12 @@ function hien(k){
   dlg.querySelectorAll('.v-thumbs img').forEach((t,j)=>t.classList.toggle('on',j===i));
 }
 function mo(id){
-  cur=CONG_TRINH.find(a=>a.id===id);if(!cur)return;
+  cur=CONG_TRINH.concat(CHE_TAO).find(a=>a.id===id);if(!cur)return;
   ds=flat(cur);
   $('.v-thumbs').innerHTML=ds.map((x,j)=>`<img src="${x.src}" alt="Ảnh ${j+1}" data-j="${j}" loading="lazy">`).join('');
   dlg.showModal();hien(0);
 }
+window.moAlbum=mo;
 box.onclick=e=>{const b=e.target.closest('.album');if(b)mo(b.dataset.id)};
 more.onclick=()=>{het=true;ve()};
 document.querySelectorAll('#loc button').forEach(b=>b.onclick=()=>{

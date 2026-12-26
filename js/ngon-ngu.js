@@ -1,6 +1,16 @@
 // Chuyển ngữ Việt / Anh. Khóa là đúng chữ tiếng Việt trên trang; sửa chữ tiếng Việt thì sửa cả khóa ở đây.
 (()=>{
 const EN={
+ "Lắp đặt thiết bị cơ điện tổ máy": "Installation of generating unit E&M equipment",
+ "Tổ hợp kết cấu tại bãi cổng trục": "Assembly in the gantry crane yard",
+ "Tổ hợp, hàn kết cấu tại bãi nhà máy": "Assembly and welding in the factory yard",
+ "Xuất xưởng và vận chuyển": "Dispatch and transport",
+ "Cẩu xếp, vận chuyển thiết bị từ nhà máy": "Loading and transport of equipment from the factory",
+ "Chi tiết cơ khí và kết cấu thép": "Machine parts and steel structures",
+ "Gia công chi tiết, dầm và kết cấu thép": "Machining of parts, beams and steel structures",
+ "Chế tạo tại xưởng": "Workshop fabrication",
+ "Kết cấu cửa van tại nhà máy": "Gate structures at the factory",
+ "Đường ống áp lực tại xưởng": "Penstocks in the workshop",
  "Gia công cắt laser thép tấm: bàn cắt 3 x 12 m, thép dày đến 50 mm": "Steel plate laser cutting: 3 x 12 m table, steel up to 50 mm thick",
  "Bàn cắt 3 x 12 m, thép dày đến 50 mm": "3 x 12 m table, steel up to 50 mm thick",
  "Gia công cắt laser thép tấm": "Steel plate laser cutting",

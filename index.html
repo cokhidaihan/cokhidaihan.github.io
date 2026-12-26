@@ -22,6 +22,7 @@
         <li><a href="#gioi-thieu">Giới thiệu</a></li>
         <li><a href="#linh-vuc">Lĩnh vực</a></li>
         <li><a href="#du-an">Dự án</a></li>
+        <li><a href="#che-tao">Chế tạo</a></li>
         <li><a href="#quy-trinh">Quy trình</a></li>
         <li><a href="#thu-vien">Hình ảnh</a></li>
         <li><a href="ho-so-nang-luc.html">Hồ sơ năng lực</a></li>
@@ -125,21 +126,34 @@
         <button class="on" data-f="all">Tất cả</button>
         <button data-f="thuy">Thủy công</button>
         <button data-f="nang">Nâng hạ</button>
-        <button data-f="thep">Kết cấu thép</button>
+        <button data-f="lap">Lắp máy</button>
       </div>
     </div>
     <div class="projects">
       <article class="pj" data-c="thuy" data-ct="can-gio"><img src="anh/du-an/can-gio.webp" alt="Cửa van inox Cần Giờ" loading="lazy"><div class="info"><span class="tag">Thủy công</span><h3>Cửa van inox Cần Giờ</h3><small>TP. Hồ Chí Minh · Cửa van inox SUS304, bộ số 2 nặng 400 tấn</small></div></article>
       <article class="pj" data-c="thuy" data-ct="nam-houng-1"><img src="anh/du-an/nam-houng.webp" alt="Thủy điện Nam Houng 1 (Lào)" loading="lazy"><div class="info"><span class="tag">Thủy công</span><h3>Thủy điện Nam Houng 1 (Lào)</h3><small>2021 · 1.500 tấn cơ khí thủy công và thiết bị nâng</small></div></article>
-      <article class="pj" data-c="thuy" data-ct="dak-mi-2"><img src="anh/du-an/dak-mi-2.webp" alt="Thủy điện Đăk Mi 2" loading="lazy"><div class="info"><span class="tag">Thủy công</span><h3>Thủy điện Đăk Mi 2</h3><small>2020 · Đường ống áp lực, 1.100 tấn</small></div></article>
       <article class="pj" data-c="thuy" data-ct="son-tay"><img src="anh/du-an/son-tay.webp" alt="Thủy điện Sơn Tây" loading="lazy"><div class="info"><span class="tag">Thủy công</span><h3>Thủy điện Sơn Tây</h3><small>2019 · Cơ khí thủy công và thiết bị nâng, 569 tấn</small></div></article>
-      <article class="pj" data-c="thuy" data-ct="su-pan-1"><img src="anh/du-an/su-pan-1.webp" alt="Thủy điện Sử Pán 1" loading="lazy"><div class="info"><span class="tag">Thủy công</span><h3>Thủy điện Sử Pán 1</h3><small>2018 · Cơ khí thủy công, 514 tấn</small></div></article>
       <article class="pj" data-c="nang" data-ct="alin-b2"><img src="anh/du-an/alin-b2.webp" alt="Thủy điện Alin B2" loading="lazy"><div class="info"><span class="tag">Nâng hạ</span><h3>Thủy điện Alin B2</h3><small>2018 · Cơ khí thủy công và thiết bị nâng, 485 tấn</small></div></article>
-      <article class="pj" data-c="nang" data-ct="dak-doa"><img src="anh/du-an/dak-doa.webp" alt="Thủy điện Đak Đoa" loading="lazy"><div class="info"><span class="tag">Nâng hạ</span><h3>Thủy điện Đak Đoa</h3><small>Cầu trục chân dê đập tràn 100 tấn</small></div></article>
+      <article class="pj" data-c="lap" data-ct="dak-doa"><img src="anh/du-an/dak-doa-lapmay.webp" alt="Thủy điện Đak Đoa" loading="lazy"><div class="info"><span class="tag">Lắp máy</span><h3>Thủy điện Đak Đoa</h3><small>Lắp đặt thiết bị cơ điện tổ máy</small></div></article>
       <article class="pj" data-c="nang" data-ct="duong-an-khe"><img src="anh/du-an/an-khe-cau-truc.webp" alt="Nhà máy đường An Khê" loading="lazy"><div class="info"><span class="tag">Nâng hạ</span><h3>Nhà máy đường An Khê</h3><small>2016 · Cầu trục 80 tấn, cầu trục băng tải cào</small></div></article>
-      <article class="pj" data-c="thep" data-ct="samsung"><img src="anh/du-an/samsung.webp" alt="Nhà máy Samsung Bắc Ninh" loading="lazy"><div class="info"><span class="tag">Kết cấu thép</span><h3>Nhà máy Samsung Bắc Ninh</h3><small>Lắp đặt kết cấu thép, 1.600 tấn</small></div></article>
     </div>
     <p style="margin-top:28px"><a class="btn" href="ho-so-nang-luc.html#hop-dong">Xem toàn bộ hợp đồng</a></p>
+  </div>
+</section>
+
+<section id="che-tao">
+  <div class="wrap reveal">
+    <div class="head">
+      <div><span class="kicker">Chế tạo</span><h2>Chế tạo tại xưởng</h2></div>
+      <div class="filters" id="ct-loc">
+        <button class="on" data-f="all">Tất cả</button>
+        <button data-f="td">Thủy điện</button>
+        <button data-f="cn">Nhà máy công nghiệp</button>
+        <button data-f="xuong">Xưởng</button>
+      </div>
+    </div>
+    <div class="projects" id="ct-grid"></div>
+    <p style="margin-top:28px"><button class="btn" id="ct-more" type="button"></button></p>
   </div>
 </section>
 
@@ -227,13 +241,14 @@ links.onclick=()=>links.classList.remove('open');
 
 document.querySelectorAll('#du-an .filters button').forEach(b=>b.onclick=()=>{
   document.querySelector('#du-an .filters .on').classList.remove('on');b.classList.add('on');
-  document.querySelectorAll('.pj').forEach(p=>p.classList.toggle('hide',b.dataset.f!=='all'&&p.dataset.c!==b.dataset.f));
+  document.querySelectorAll('#du-an .pj').forEach(p=>p.classList.toggle('hide',b.dataset.f!=='all'&&p.dataset.c!==b.dataset.f));
 });
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
 </script>
 <script src="js/cong-trinh.js"></script>
+<script src="js/che-tao.js"></script>
 <script src="js/thu-vien.js"></script>
 <script src="js/ngon-ngu.js"></script>
 </body>
