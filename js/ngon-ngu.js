@@ -1,6 +1,7 @@
 // Chuyển ngữ Việt / Anh. Khóa là đúng chữ tiếng Việt trên trang; sửa chữ tiếng Việt thì sửa cả khóa ở đây.
 (()=>{
 const EN={
+ "Trang nội bộ": "Staff portal",
  "Thủy điện A Roàng (Huế)": "A Roang Hydropower Plant (Hue)",
  "Sửa chữa, bảo dưỡng van cầu nhà máy thủy điện": "Repair and maintenance of the hydropower plant spherical valve",
  "Tháng 7/2026": "July 2026",
@@ -556,7 +557,7 @@ function ap(o,key,val,set){
 }
 function chu(n){
   const p=n.parentElement;
-  if(p&&p.closest('script,style,.lang'))return;
+  if(p&&p.closest('script,style,.lang button'))return;
   ap(n,'t',n.nodeValue,v=>n.nodeValue=v);
 }
 function the(e){
